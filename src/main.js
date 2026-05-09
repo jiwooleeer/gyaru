@@ -513,8 +513,11 @@ function convert(raw, m) {
 /* ── 타이핑 애니메이션 ── */
 let typingTimer = null;
 function typeIntoScreen(finalText) {
-  if (typingTimer) clearInterval(typingTimer);
-  outputEl.innerHTML = '';
+  if (typingTimer) {
+    clearInterval(typingTimer);
+    typingTimer = null;
+  }
+  while (outputEl.firstChild) outputEl.removeChild(outputEl.firstChild);
   const cursor = document.createElement('span');
   cursor.className = 'cursor-blink';
   outputEl.appendChild(cursor);
