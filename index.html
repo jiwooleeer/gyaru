@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>갸루 변환기</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <div class="phone-wrap">
+      <img class="phone-bg" src="./etc/phone2.png" alt="phone" />
+
+      <div class="screen-area">
+        <div class="screen-inner">
+          <div class="status-bar">
+            <span class="signal">▌▌▌</span>
+            <span class="carrier">GYARU</span>
+            <span class="battery">▐██▌</span>
+          </div>
+          <div class="output-text" id="outputText"></div>
+        </div>
+      </div>
+
+      <div class="controls-area">
+        <div class="mode-row">
+          <button class="mode-btn active" data-mode="kogal">코갸루</button>
+          <button class="mode-btn" data-mode="manba">만바</button>
+          <button class="mode-btn" data-mode="hime">히메</button>
+        </div>
+        <div class="input-row">
+          <input
+            type="text"
+            id="inputText"
+            class="text-input"
+            placeholder="텍스트 입력..."
+            maxlength="60"
+            autocomplete="off"
+          />
+          <button class="go-btn" id="goBtn">GO</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
